@@ -38,7 +38,7 @@ export default function GoogleReviews() {
                     {review.reviewer.public_details && <p>{review.reviewer.public_details}</p>}
                   </div>
                 </header>
-                <div className="google-review-rating" aria-label={`${review.rating} out of 5 stars`}>
+                <div className="google-review-rating" role="img" aria-label={`${review.rating} out of 5 stars`}>
                   <span aria-hidden="true">{'★'.repeat(review.rating)}</span>
                 </div>
                 <p className="google-review-copy">{review.text}</p>
@@ -57,7 +57,7 @@ export default function GoogleReviews() {
                     </div>
                   ) : null;
                 })}
-                <a className="google-review-link" href={review.review_link} target="_blank" rel="noopener noreferrer">
+                <a className="google-review-link" href={review.review_link} target="_blank" rel="noopener noreferrer" aria-label={`Read ${review.reviewer.name}’s review on Google`}>
                   View this review on Google <span aria-hidden="true">↗</span>
                 </a>
               </article>
