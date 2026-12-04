@@ -68,3 +68,22 @@ body{background:var(--bg)}
 .header-inner{min-height:94px}
 @media(max-width:1020px){.brand-logo-header{width:96px;max-height:72px}.header-inner{min-height:84px}}
 @media(max-width:680px){.brand-logo-header{width:88px;max-height:66px}.header-inner{min-height:77px}.brand-logo-footer{width:135px}}
+
+.google-reviews-heading{margin-bottom:38px}
+.google-reviews-heading .btn{margin-top:8px}
+.google-reviews-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.google-review-card{display:flex;flex-direction:column;min-width:0;padding:24px}
+.google-review-person{display:flex;align-items:center;gap:13px;min-width:0}
+.google-review-avatar,.google-review-avatar-placeholder{width:52px;height:52px;flex:0 0 52px;border-radius:50%;object-fit:cover;background:#43245d;border:1px solid #78529a}
+.google-review-avatar-placeholder{display:grid;place-items:center;color:var(--primary);font-weight:800}
+.google-review-person h3{margin:0 0 4px;color:var(--heading-purple);font-size:1.04rem;overflow-wrap:anywhere}
+.google-review-person p{margin:0;font-size:.78rem;line-height:1.35}
+.google-review-rating{margin:17px 0 10px;color:var(--primary);letter-spacing:.13em;font-size:1.05rem;line-height:1}
+.google-review-copy{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.91rem;line-height:1.6;margin:0 0 18px;color:#e3d8ec}
+.google-review-photo{position:relative;overflow:hidden;aspect-ratio:16/10;width:100%;margin:0 0 18px;border:1px solid var(--border);border-radius:13px;background:#1a0b29}
+.google-review-photo img{object-fit:cover}
+.google-review-link{display:inline-flex;align-items:center;gap:7px;margin-top:auto;padding-top:12px;color:var(--primary);font-size:.87rem;font-weight:800}
+.google-review-link:hover{text-decoration:underline}
+.google-review-link:focus-visible,.google-reviews-heading .btn:focus-visible{outline:3px solid var(--primary);outline-offset:4px}
+@media(max-width:1020px){.google-reviews-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.google-reviews-grid{grid-template-columns:1fr}.google-review-card{padding:21px}}
