@@ -3,6 +3,7 @@ import { Phone, MessageCircle, Clock3, Truck, ShieldCheck, MapPin, CheckCircle2,
 import { SITE, SERVICES, whatsappText } from '@/lib/site';
 import ServiceCard from '@/components/ServiceCard';
 import ContactForm from '@/components/ContactForm';
+import GoogleReviews from '@/components/GoogleReviews';
 const FAQ=[
  {q:'Is MTM Recovery available 24 hours a day?',a:'Yes. You can call MTM Recovery at any time for an emergency recovery enquiry.'},
  {q:'Can you help when my car will not start?',a:'Contact us with your location and vehicle details. We can discuss jump-start and breakdown recovery options.'},
@@ -21,6 +22,7 @@ export default function Home(){return <>
  {icon:<Wrench/>,title:'Roadside Help',desc:'Ask about jump starts and support for common vehicle problems.'},
  {icon:<MapPin/>,title:'Long-Distance Transport',desc:'Vehicle transport enquiries from Manchester to destinations across the UK.'}
 ].map(x=><div className="feature panel" key={x.title}><div className="feature-icon">{x.icon}</div><h3>{x.title}</h3><p>{x.desc}</p></div>)}</div></section>
+<GoogleReviews/>
 <section className="section section-muted"><div className="container"><div className="center-head"><div className="eyebrow">How it works</div><h2>Three easy steps</h2></div><div className="steps">{[
  ['01','Call or WhatsApp','Tell us where you are, what vehicle you have and what has happened.'],
  ['02','Discuss your options','Share your pickup and destination details so we can discuss the service.'],
